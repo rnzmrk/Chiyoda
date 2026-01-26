@@ -27,6 +27,18 @@ import {
     DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu"
 
+import Link from "next/link"
+import {
+  Breadcrumb,
+  BreadcrumbItem,
+  BreadcrumbLink,
+  BreadcrumbList,
+  BreadcrumbPage,
+  BreadcrumbSeparator,
+} from "@/components/ui/breadcrumb"
+
+
+
 export default function Page() {
     const [searchTerm, setSearchTerm] = useState("")
 
@@ -179,7 +191,27 @@ export default function Page() {
     }
 
     return (
+
+        
         <div className="flex-1 space-y-6 p-8 pt-6">
+
+            {/* Breadcrumbs Section */}
+            <Breadcrumb>
+                <BreadcrumbList>
+                    <BreadcrumbItem>
+                    <BreadcrumbLink asChild>
+                        <Link href="/">Home</Link>
+                    </BreadcrumbLink>
+                    </BreadcrumbItem>
+                    <BreadcrumbSeparator />
+                    <BreadcrumbItem>
+                    <BreadcrumbLink asChild>
+                        <Link href="/Outgoing">Outgoing</Link>
+                    </BreadcrumbLink>
+                    </BreadcrumbItem>
+                </BreadcrumbList>
+            </Breadcrumb>
+
             {/* Header */}
             <div className="flex items-center justify-between">
                 <div>
