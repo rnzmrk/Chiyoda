@@ -32,14 +32,14 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu"
 
-// Menu items with optional `children` for dropdowns
+// Menu items
 const items = [
   { 
     title: "Home", 
-    url: "/", 
+    url: "/Home", 
     icon: Home 
   },
-  { 
+  {   
     title: "Inventory", 
     url: "/Inventory", 
     icon: Warehouse 
